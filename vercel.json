@@ -38,5 +38,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/exposicion060326",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/exposicion060326/:path*",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }

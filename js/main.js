@@ -88,7 +88,7 @@
     var container = document.getElementById('qrCode');
     if (!container) return;
 
-    var url = BASE_URL + '/exposicion060326/';
+    var url = BASE_URL + '/exposicion-anterior/guia/';
 
     // Load QRious library dynamically (lightweight QR lib)
     var script = document.createElement('script');
